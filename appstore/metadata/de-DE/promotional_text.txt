@@ -1,0 +1,1 @@
+Wähl einen Ordner mit Markdown-Notizen und lies sie wie ein Buch – mit Links, Tabellen und Bildern. Die App verändert nie eine Datei.

@@ -1,0 +1,2 @@
+# The app's bundle ID ($(BUNDLE_ID_PREFIX).reader in Config/Config.xcconfig).
+app_identifier("eu.fiddlehead.sola.reader")

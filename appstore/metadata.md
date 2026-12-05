@@ -71,7 +71,7 @@ fastlane select_build build:<nummer>    # Build der Version zuweisen (wartet auf
 fastlane status                         # Versionen, Zustand, zugewiesener Build, letzte Uploads
 ```
 
-Nichts davon reicht zur Prüfung ein. Nicht über die API: App anlegen, App-Datenschutz („Daten werden nicht erfasst“), Preis und Verfügbarkeit.
+Nichts davon reicht zur Prüfung ein. `fastlane pricing` setzt einmalig „kostenlos, alle Länder“. Nicht über die API: App anlegen, App-Datenschutz („Daten werden nicht erfasst“).
 
 ## Vor dem Einreichen
 
@@ -83,9 +83,8 @@ Erledigt (5.12.2026):
 Noch zu tun:
 
 1. **App in App Store Connect anlegen** (geht nicht über den API-Schlüssel): Apps → + → Neue App → iOS, Name „Sola Reader“, Primärsprache Deutsch, Bundle-ID `eu.fiddlehead.sola.reader`, SKU `eu.fiddlehead.sola.reader`, Zugriff: voll. Ist der Name vergeben, z. B. „Sola Reader – Markdown“ und `metadata/<sprache>/name.txt` anpassen.
-2. `fastlane build`, dann `fastlane metadata`, dann `fastlane select_build build:<nummer, die build ausgibt>`.
+2. `fastlane build`, dann `fastlane metadata`, `fastlane pricing` (kostenlos, alle Länder), dann `fastlane select_build build:<nummer, die build ausgibt>`.
 3. **App-Datenschutz:** „Daten werden nicht erfasst“ → Veröffentlichen.
-4. **Preise und Verfügbarkeit:** kostenlos, alle Länder.
-5. In TestFlight kurz prüfen (siehe `TestFlight/GUIDE.md`), dann „Zur Prüfung hinzufügen“.
+4. In TestFlight kurz prüfen (siehe `TestFlight/GUIDE.md`), dann „Zur Prüfung hinzufügen“.
 
-Nach der Freigabe: App-Store-Link auf fiddlehead.eu eintragen (`sola-reader/index.md`) und Release taggen.
+Nach der Freigabe: App-Store-Link auf fiddlehead.eu eintragen (`appstore:` in `_data/apps.yml`, Eintrag `sola-reader`) und Release taggen.

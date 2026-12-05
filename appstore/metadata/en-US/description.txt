@@ -1,0 +1,29 @@
+Sola Reader shows a folder of Markdown notes as a tree and renders every note beautifully.
+
+Choose a folder in the Files app once – iCloud Drive, On My iPhone or any other location. The app remembers access and reopens it on the next launch.
+
+A PLEASURE TO READ
+• Headings, tables, task lists, code blocks and images.
+• Dark mode and adjustable font size.
+• Front matter shows up as a folding "Metadata" box.
+• The plain source, if you want it.
+
+EVERYTHING LINKED
+• Relative links between notes, even without ".md".
+• Wiki links like [[Note]] and [[Note|Alias]].
+• Anchors to headings and relative images.
+• Web links open in Safari.
+
+FOUND IN NO TIME
+• Expand and collapse folders; the app remembers what's open.
+• Search file names or contents – in the whole folder or just the current one.
+• Pinned and recently opened notes on the start screen.
+• iCloud files that aren't downloaded yet load when you open them.
+
+YOUR NOTES STAY WITH YOU
+• The app only reads and never changes a file.
+• No account, no ads, no tracking.
+
+Curious? "Try the sample notes" shows everything without a folder of your own.
+
+For iPhone and iPad. Sola Reader is free and open source.

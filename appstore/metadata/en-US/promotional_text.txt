@@ -1,0 +1,1 @@
+Pick a folder of Markdown notes and read them like a book – with links, tables and images. The app never changes a file.

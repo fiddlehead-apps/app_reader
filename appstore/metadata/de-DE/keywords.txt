@@ -1,0 +1,1 @@
+markdown,notizen,md,ordner,baum,lesen,viewer,wiki,links,icloud,dateien,notes,vault,zettelkasten

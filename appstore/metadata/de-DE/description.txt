@@ -1,0 +1,29 @@
+Sola Reader zeigt einen Ordner mit Markdown-Notizen als Baum und stellt jede Notiz schön dar.
+
+Wähl einmal einen Ordner in der Dateien-App – iCloud Drive, „Auf meinem iPhone“ oder einen anderen Speicherort. Die App merkt sich den Zugriff und öffnet ihn beim nächsten Start direkt wieder.
+
+SCHÖN ZU LESEN
+• Überschriften, Tabellen, Aufgabenlisten, Code-Blöcke und Bilder.
+• Dark Mode und einstellbare Schriftgröße.
+• Front Matter erscheint als einklappbarer Kasten „Metadaten“.
+• Auf Wunsch der reine Quelltext.
+
+ALLES VERLINKT
+• Relative Links zwischen Notizen, auch ohne „.md“.
+• Wiki-Links wie [[Notiz]] und [[Notiz|Alias]].
+• Sprungmarken zu Überschriften und relative Bilder.
+• Web-Links öffnen sich in Safari.
+
+SCHNELL GEFUNDEN
+• Ordner auf- und zuklappen, der Zustand bleibt erhalten.
+• Suche nach Dateinamen oder im Inhalt – im ganzen Ordner oder nur im aktuellen.
+• Angeheftete und zuletzt geöffnete Notizen auf der Startseite.
+• Noch nicht geladene iCloud-Dateien werden beim Öffnen automatisch geladen.
+
+DEINE NOTIZEN BLEIBEN BEI DIR
+• Die App liest nur und verändert nie eine Datei.
+• Kein Konto, keine Werbung, kein Tracking.
+
+Neugierig? „Beispielnotizen ansehen“ zeigt alles, ohne eigenen Ordner.
+
+Für iPhone und iPad. Sola Reader ist kostenlos und Open Source.
